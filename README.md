@@ -6,7 +6,7 @@
 I have used the Chinook Sample Database to practice SQL queries using MySQL Workbench. It is a relational database containing multiple tables related to customers, employees, albums, artists, tracks, invoices, and sales.
 
 ##Link
-Chinook GitHub repository: https://github.com/lerocha/chinook-database?utm_source=chatgpt.com
+Chinook GitHub repository: https://github.com/lerocha/chinook-database
 
 ## Tools Used
 - MySQL Workbench
