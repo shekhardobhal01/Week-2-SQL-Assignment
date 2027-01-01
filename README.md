@@ -1,5 +1,4 @@
 # Week-2-SQL-Assignment
-# Week-2-SQL-Assignment
 
 ## Dataset
 **Chinook Sample Database**
